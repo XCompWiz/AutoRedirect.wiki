@@ -1,1 +1,1 @@
-Welcome to the AutoRedirect wiki!
+* For admins: [[Configuration]].
