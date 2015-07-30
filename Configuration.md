@@ -1,5 +1,5 @@
 (This text modeled from https://github.com/df-wiki/namespacelinks)
-This extension's configuration is located at `Mediawiki:AutoRedirect namespace configuration`. By default, only admins (sysops) can edit pages in the `Mediawiki:` namespace (the [editinterface right](http://www.mediawiki.org/wiki/User_rights#editinterface) controls this).
+This extension's configuration is located at `Mediawiki:Autoredirect-namespaces`. By default, only admins (sysops) can edit pages in the `Mediawiki:` namespace (the [editinterface right](http://www.mediawiki.org/wiki/User_rights#editinterface) controls this).
 
 ### Configuration format
 Basic configuration:
